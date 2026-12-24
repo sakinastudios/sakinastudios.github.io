@@ -18,7 +18,7 @@
     <main>
       <p class="muted"><a href="./">Sakina</a></p>
       <h1>Privacy policy for Sakina Distributor</h1>
-      <p class="muted">Last updated 22 December 2026</p>
+      <p class="muted">Last updated 24 December 2026</p>
 
       <h2>What the app is</h2>
       <p>
@@ -32,15 +32,19 @@
       <ul>
         <li>
           <strong>YouTube</strong> (Google): permission to upload videos to the channel
-          (<code>youtube.upload</code>) and to read the channel's own basic information and the status of its
-          uploads (<code>youtube.readonly</code>). This is used to upload the video the owner chose, to confirm
+          (<code>youtube.upload</code>), to read the channel's own basic information and the status of its
+          uploads (<code>youtube.readonly</code>), and to read the statistics of the channel's own videos
+          (<code>yt-analytics.readonly</code>). This is used to upload the video the owner chose, to confirm
           which channel is signed in, to see when YouTube has finished processing the upload, and to read the
-          views, likes and comments of the owner's videos and the channel's number of subscribers.
+          views, likes and comments of the owner's videos, how long they are watched, where viewers stop, where
+          the views come from and the subscribers they bring, and the channel's number of subscribers. These are
+          totals per video; the app reads nothing about single viewers.
         </li>
         <li>
           <strong>Instagram and Facebook</strong> (Meta): permission to publish Reels to the Instagram professional accounts
           and Facebook Pages the owner selects, and to read those accounts' names, their number of followers and
-          the views, likes, comments and shares of the owner's own posts.
+          the views, likes, comments, shares, saves, reach, watch time and new followers of the owner's own
+          posts (<code>instagram_manage_insights</code>, <code>read_insights</code>).
         </li>
         <li><strong>TikTok</strong>: nothing. The owner posts on TikTok's website by hand.</li>
       </ul>
